@@ -82,7 +82,7 @@ def lesson_content(track: dict, quest: dict, lesson: dict) -> rx.Component:
     mistake_components = [
         rx.box(
             rx.hstack(
-                rx.icon("alert-circle", color="#f472b6", size=16),
+                rx.icon("circle-alert", color="#f472b6", size=16),
                 rx.text(m, color="#e2e8f0", font_size="0.95em"),
                 spacing="2",
                 align="center",
@@ -316,7 +316,7 @@ def lesson_content(track: dict, quest: dict, lesson: dict) -> rx.Component:
         ),
 
         # Common mistakes
-        section_heading("Common Mistakes", "alert-circle", "#f472b6"),
+        section_heading("Common Mistakes", "circle-alert", "#f472b6"),
 
         rx.vstack(
             *mistake_components,
@@ -325,7 +325,7 @@ def lesson_content(track: dict, quest: dict, lesson: dict) -> rx.Component:
         ),
 
         # Knowledge check
-        section_heading("Knowledge Check", "help-circle", accent),
+        section_heading("Knowledge Check", "circle-help", accent),
 
         rx.vstack(
             rx.text(
